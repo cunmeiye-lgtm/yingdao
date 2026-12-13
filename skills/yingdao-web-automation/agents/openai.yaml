@@ -1,0 +1,4 @@
+interface:
+  display_name: "影刀网页自动化开发"
+  short_description: "优先复用网页自身请求，开发支持手动和跨电脑调度的影刀流程"
+  default_prompt: "使用 $yingdao-web-automation 开发影刀网页自动化，先核实网页自身的请求，再实现并验证手动运行和调度运行。"

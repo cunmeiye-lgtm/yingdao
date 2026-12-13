@@ -1,0 +1,19 @@
+# Local credentials and browser captures
+.env
+.env.*
+!.env.example
+*.har
+*.har.gz
+storageState*.json
+cookies*.json
+playwright/.auth/
+# Development and test output
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
